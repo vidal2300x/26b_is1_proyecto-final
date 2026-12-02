@@ -94,7 +94,6 @@ Código fuente: [e6_er_calificaciones_catalogo.uml](./docs/architecture/diagrams
 - [Módulo 5: Calendario de Exámenes](./modulos/m5_calendarioExs.md)
 - 
 - 
-- [Módulo 8: Asignación de Aulas](./modulos/m8_Aulas.md)
   
 ## Autenticación y autorización
 
